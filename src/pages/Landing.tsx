@@ -12,33 +12,90 @@ const Landing: React.FC = () => {
 
       {/* Hero Section */}
       <section className="max-w-7xl mx-auto px-6 py-20 text-center">
-        <div className="max-w-3xl mx-auto">
-          <div className="inline-flex items-center px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-900 mb-6">
+        <div className="max-w-4xl mx-auto">
+          <div className="inline-flex items-center px-4 py-2 bg-yellow-50 border border-yellow-200 rounded-full text-sm font-medium text-gray-900 mb-6">
             <Star className="w-4 h-4 mr-2 text-yellow-500 fill-yellow-500" />
-            Trusted by 500+ Zcash projects
+            Join 500+ product teams making data-driven decisions
           </div>
-          <h1 className="text-6xl font-bold text-gray-900 mb-6 tracking-tight">
-            Understand Your Users.<br />Grow Your Zcash Product.
+          <h1 className="text-6xl font-bold text-gray-900 mb-6 tracking-tight leading-tight">
+            Stop Guessing What Your Users Want.<br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-blue-600">Start Knowing.</span>
           </h1>
-          <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-            The most comprehensive analytics platform for Zcash-based Web3 startups. Track wallet behavior, retention, and productivity with privacy-first insights.
+          <p className="text-2xl text-gray-700 mb-4 font-medium">
+            Turn wallet behavior into actionable insights your team actually uses
           </p>
-          <div className="flex items-center justify-center space-x-4">
+          <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
+            Stop making roadmap decisions based on gut feelings. Boardling shows you exactly what features drive retention, which users are about to churn, and how you stack up against competitors—so you can ship what actually matters.
+          </p>
+          <div className="flex items-center justify-center space-x-4 mb-6">
             <button
               onClick={() => navigate('/signup')}
-              className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-white bg-black rounded-full hover:bg-gray-800 transition-all"
+              className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-white bg-black rounded-full hover:bg-gray-800 transition-all shadow-lg hover:shadow-xl"
             >
-              <span className="mr-2">Start Free Trial</span>
+              <span className="mr-2">See Your Data in 5 Minutes</span>
               <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
             </button>
             <button
-              onClick={() => navigate('/signin')}
-              className="px-8 py-4 text-lg font-medium text-gray-700 bg-white border-2 border-gray-200 rounded-full hover:border-gray-900 transition-all"
+              onClick={() => navigate('/features')}
+              className="px-8 py-4 text-lg font-medium text-gray-700 bg-white border-2 border-gray-300 rounded-full hover:border-gray-900 hover:bg-gray-50 transition-all"
             >
-              Sign In
+              See How It Works
             </button>
           </div>
-          <p className="mt-4 text-sm text-gray-500">No credit card required • 14-day free trial</p>
+          <p className="text-sm text-gray-500">Free 14-day trial • No credit card • 2-minute setup</p>
+        </div>
+      </section>
+
+      {/* Pain Points Section */}
+      <section className="max-w-7xl mx-auto px-6 py-16 bg-gray-50 rounded-3xl">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">
+            Building in the dark? You're not alone.
+          </h2>
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            Most Web3 teams are flying blind, making expensive bets without knowing what users actually want.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="bg-white p-6 rounded-xl border border-red-100">
+            <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+              <span className="text-2xl">😰</span>
+            </div>
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Guessing what to build next</h3>
+            <p className="text-sm text-gray-600">
+              Your roadmap is based on opinions, not data. Ship features that flop while competitors pull ahead.
+            </p>
+          </div>
+
+          <div className="bg-white p-6 rounded-xl border border-red-100">
+            <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+              <span className="text-2xl">📉</span>
+            </div>
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Users churning silently</h3>
+            <p className="text-sm text-gray-600">
+              By the time you notice drop-offs, it's too late. High-value users leave without warning.
+            </p>
+          </div>
+
+          <div className="bg-white p-6 rounded-xl border border-red-100">
+            <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+              <span className="text-2xl">🤷</span>
+            </div>
+            <h3 className="text-lg font-bold text-gray-900 mb-2">No clue how you compare</h3>
+            <p className="text-sm text-gray-600">
+              Are your metrics good or bad? You have no idea—because you can't see what's working for competitors.
+            </p>
+          </div>
+        </div>
+
+        <div className="text-center mt-12">
+          <p className="text-lg font-medium text-gray-900 mb-4">
+            The cost? Wasted dev time, missed opportunities, and preventable churn.
+          </p>
+          <p className="text-gray-600">
+            Boardling gives you the clarity to make confident, data-backed decisions—starting today.
+          </p>
         </div>
       </section>
 
@@ -67,10 +124,10 @@ const Landing: React.FC = () => {
       {/* Features Grid */}
       <section id="features" className="max-w-7xl mx-auto px-6 py-20 bg-gray-50 rounded-3xl my-12">
         <h2 className="text-4xl font-bold text-center text-gray-900 mb-4">
-          Everything You Need to Understand Your Users
+          From Guesswork to Growth—in One Platform
         </h2>
         <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
-          Powerful analytics tools designed specifically for Zcash and privacy-focused blockchain products
+          Get the insights product teams need to ship with confidence, retain users, and beat competitors
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {[
@@ -272,19 +329,24 @@ const Landing: React.FC = () => {
 
       {/* CTA Section */}
       <section className="max-w-7xl mx-auto px-6 py-20 text-center">
-        <div className="bg-black text-white rounded-2xl p-12">
-          <h2 className="text-4xl font-bold mb-4">Ready to grow your Zcash product?</h2>
-          <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-            Join leading Zcash startups using Boardling to understand their users and drive growth.
-          </p>
-          <button
-            onClick={() => navigate('/signup')}
-            className="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-black bg-white rounded-full hover:bg-gray-100 transition-all"
-          >
-            <span className="mr-2">Start Free Trial</span>
-            <ArrowRight className="w-5 h-5" />
-          </button>
-          <p className="mt-4 text-sm text-gray-400">14-day free trial • No credit card required</p>
+        <div className="bg-gradient-to-br from-gray-900 to-black text-white rounded-2xl p-12 relative overflow-hidden">
+          <div className="absolute inset-0 bg-grid-white/[0.02] bg-[size:60px_60px]"></div>
+          <div className="relative z-10">
+            <h2 className="text-4xl font-bold mb-4">
+              Every week you wait, competitors get smarter.
+            </h2>
+            <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+              Stop shipping blind. Start with a 14-day free trial and see what your users actually want—before your next sprint planning.
+            </p>
+            <button
+              onClick={() => navigate('/signup')}
+              className="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-black bg-white rounded-full hover:bg-gray-100 transition-all shadow-2xl hover:shadow-white/20"
+            >
+              <span className="mr-2">Get Started Free</span>
+              <ArrowRight className="w-5 h-5" />
+            </button>
+            <p className="mt-4 text-sm text-gray-400">Setup in 2 minutes • No credit card • Cancel anytime</p>
+          </div>
         </div>
       </section>
 
